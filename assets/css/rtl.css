@@ -1,0 +1,205 @@
+/* =============================================
+   TITANS RFC - RTL (Right-to-Left) Styles
+   Applied via [dir="rtl"] on <html>
+   ============================================= */
+
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] h1, 
+[dir="rtl"] h2, 
+[dir="rtl"] h3, 
+[dir="rtl"] h4, 
+[dir="rtl"] h5, 
+[dir="rtl"] h6,
+[dir="rtl"] p,
+[dir="rtl"] li,
+[dir="rtl"] span,
+[dir="rtl"] time {
+  text-align: right;
+}
+
+/* Center aligned elements */
+[dir="rtl"] .section-header,
+[dir="rtl"] .section-header h2,
+[dir="rtl"] .section-header p,
+[dir="rtl"] .page-hero,
+[dir="rtl"] .page-hero h1,
+[dir="rtl"] .page-hero p,
+[dir="rtl"] .breadcrumb,
+[dir="rtl"] .breadcrumb span,
+[dir="rtl"] .pricing-card,
+[dir="rtl"] .pricing-card .price-amount,
+[dir="rtl"] .pricing-card .price-duration,
+[dir="rtl"] .fixture-tabs,
+[dir="rtl"] .testimonials-grid .testimonial-card,
+[dir="rtl"] .testimonials-grid .stars,
+[dir="rtl"] .testimonials-grid .testimonial-author {
+  text-align: center !important;
+}
+
+/* Override media-query hardcoded left alignment */
+@media (min-width: 1024px) {
+  [dir="rtl"] .hero-inner,
+  [dir="rtl"] .hero-content {
+    text-align: right !important;
+  }
+  [dir="rtl"] .hero-content {
+    align-items: flex-start !important; /* Start is right under RTL */
+  }
+  [dir="rtl"] .hero-actions,
+  [dir="rtl"] .hero-stats {
+    justify-content: flex-start !important;
+  }
+}
+
+/* Price features & lists alignment */
+[dir="rtl"] .price-features,
+[dir="rtl"] .price-features li {
+  text-align: right !important;
+}
+
+[dir="rtl"] .price-features li .check {
+  margin-right: 0;
+  margin-left: var(--space-3);
+}
+
+/* Table elements alignment */
+[dir="rtl"] .fixtures-table th,
+[dir="rtl"] .fixtures-table td {
+  text-align: right !important;
+}
+
+[dir="rtl"] .fixture-venue {
+  text-align: left !important;
+}
+
+@media (max-width: 767px) {
+  [dir="rtl"] .fixture-venue {
+    text-align: center !important;
+  }
+}
+
+/* Form inputs & selections text alignment */
+[dir="rtl"] .form-label {
+  text-align: right !important;
+}
+
+[dir="rtl"] .form-control,
+[dir="rtl"] textarea.form-control,
+[dir="rtl"] select.form-control {
+  text-align: right !important;
+}
+
+/* Header & navigation overrides */
+[dir="rtl"] .footer-link:hover {
+  padding-left: 0;
+  padding-right: var(--space-2);
+}
+
+[dir="rtl"] .mobile-menu {
+  transform: translateX(-100%); /* Slide from left in RTL */
+}
+
+[dir="rtl"] .mobile-menu.open {
+  transform: translateX(0);
+}
+
+[dir="rtl"] .back-to-top {
+  right: auto;
+  left: var(--space-6);
+}
+
+[dir="rtl"] .player-badge {
+  left: auto;
+  right: var(--space-3);
+}
+
+[dir="rtl"] .pricing-badge {
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+[dir="rtl"] .input-icon-btn {
+  right: auto;
+  left: var(--space-3);
+}
+
+[dir="rtl"] .input-icon-wrap .form-control {
+  padding-right: var(--space-4);
+  padding-left: var(--space-10);
+}
+
+[dir="rtl"] select.form-control {
+  background-position: left 1rem center;
+  padding-right: var(--space-4);
+  padding-left: 2.5rem;
+}
+
+[dir="rtl"] .faq-question {
+  text-align: right !important;
+}
+
+/* Mirror chevron and arrows */
+[dir="rtl"] svg.arrow-right,
+[dir="rtl"] .breadcrumb svg {
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .footer-grid,
+[dir="rtl"] .footer-col h5,
+[dir="rtl"] .footer-brand,
+[dir="rtl"] .footer-bottom {
+  text-align: right !important;
+}
+
+/* Overriding hardcoded inline text-align styles in RTL */
+[dir="rtl"] [style*="text-align: left"],
+[dir="rtl"] [style*="text-align:left"] {
+  text-align: right !important;
+}
+
+/* Overriding flex alignment overrides inside card styles (e.g. home2) */
+[dir="rtl"] .card-body[style*="align-items: flex-start"],
+[dir="rtl"] .card-body[style*="align-items:flex-start"] {
+  align-items: flex-start !important; /* mirrors to right edge in RTL */
+}
+
+/* Mirror card left border to right border in RTL */
+[dir="rtl"] [style*="border-left: 4px solid var(--primary)"],
+[dir="rtl"] [style*="border-left:4px solid var(--primary)"] {
+  border-right: 4px solid var(--primary) !important;
+  border-left: none !important;
+}
+[dir="rtl"] [style*="border-left: 4px solid var(--secondary)"],
+[dir="rtl"] [style*="border-left:4px solid var(--secondary)"] {
+  border-right: 4px solid var(--secondary) !important;
+  border-left: none !important;
+}
+[dir="rtl"] [style*="border-left: 4px solid var(--accent-red)"],
+[dir="rtl"] [style*="border-left:4px solid var(--accent-red)"] {
+  border-right: 4px solid var(--accent-red) !important;
+  border-left: none !important;
+}
+
+@media (min-width: 768px) {
+  [dir="rtl"] .footer-bottom {
+    padding-right: 0 !important;
+    padding-left: 70px !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  [dir="rtl"] .hero-content {
+    align-items: center !important;
+    text-align: center !important;
+  }
+  [dir="rtl"] .hero-content h1,
+  [dir="rtl"] .hero-content p,
+  [dir="rtl"] .hero-content .hero-badge,
+  [dir="rtl"] .hero-content .hero-desc {
+    text-align: center !important;
+  }
+}

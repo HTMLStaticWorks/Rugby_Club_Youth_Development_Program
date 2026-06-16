@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teams & Youth Academy | Titans RFC</title>
+  <meta name="description" content="Discover the teams of Titans RFC. Explore rosters, training schedules, and youth development programs from our Senior Men's First XV to our U14 Academy.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- =============================================
+       SITE HEADER
+       ============================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <!-- Brand -->
+        <a href="../index.html" class="brand" id="brand-link">
+          <div class="brand-logo" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <span class="brand-name">Titans RFC</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="header-nav" aria-label="Main Navigation">
+          <ul class="nav-list">
+            <li><a href="../index.html" class="nav-link" id="nav-home">Home</a></li>
+            <li><a href="./home2.html" class="nav-link" id="nav-home2">Home 2</a></li>
+            <li><a href="./teams.html" class="nav-link active" id="nav-teams">Teams</a></li>
+            <li><a href="./fixtures.html" class="nav-link" id="nav-fixtures">Fixtures</a></li>
+            <li><a href="./membership.html" class="nav-link" id="nav-membership">Membership</a></li>
+            <li><a href="./sponsors.html" class="nav-link" id="nav-sponsors">Sponsors</a></li>
+            <li><a href="./contact.html" class="nav-link" id="nav-contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Actions -->
+        <div class="header-actions">
+          <button class="rtl-toggle" id="rtl-toggle-desktop" aria-label="Toggle layout direction" title="Toggle RTL/LTR">RTL</button>
+          <button class="theme-toggle" id="theme-toggle-desktop" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+          <a href="./login.html" class="btn btn-join hide-mobile" id="header-join-btn">Join Club</a>
+          <button class="hamburger" id="hamburger-menu" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =============================================
+       MOBILE NAVIGATION MENU
+       ============================================= -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="../index.html" class="mobile-nav-link" id="mobile-nav-home">Home</a></li>
+        <li><a href="./home2.html" class="mobile-nav-link" id="mobile-nav-home2">Home 2</a></li>
+        <li><a href="./teams.html" class="mobile-nav-link active" id="mobile-nav-teams">Teams</a></li>
+        <li><a href="./fixtures.html" class="mobile-nav-link" id="mobile-nav-fixtures">Fixtures</a></li>
+        <li><a href="./membership.html" class="mobile-nav-link" id="mobile-nav-membership">Membership</a></li>
+        <li><a href="./sponsors.html" class="mobile-nav-link" id="mobile-nav-sponsors">Sponsors</a></li>
+        <li><a href="./contact.html" class="mobile-nav-link" id="mobile-nav-contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-footer">
+      <div class="toggles-row">
+        <button class="rtl-toggle" id="rtl-toggle-mobile" aria-label="Toggle layout direction">RTL</button>
+        <button class="theme-toggle" id="theme-toggle-mobile" aria-label="Toggle dark mode">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+      <a href="./login.html" class="btn btn-primary btn-sm" style="width: 100%; height: 48px; margin-top: var(--space-3);">Join Club</a>
+    </div>
+  </div>
+
+  <!-- =============================================
+       PAGE HERO
+       ============================================= -->
+  <section class="page-hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('../assets/images/stadium_pitch.png');" id="teams-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        <span>Teams</span>
+      </div>
+      <h1>Titans Squads & Academy</h1>
+      <p style="max-width: 600px; margin: 0 auto; color: rgba(255,255,255,0.95) !important;">From our hard-hitting Senior First XV to our fast-growing Youth Development programs, we build rugby excellence at every level.</p>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SENIOR SQUADS SECTION
+       ============================================= -->
+  <section class="section" id="senior-squads">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">First XV</span>
+        <h2>Senior Men's First XV</h2>
+        <p>Competing in the regional Premier League, our senior side combines hard physical work with premium tactical coordination.</p>
+      </div>
+
+      <div class="player-grid">
+        <!-- Player 1 -->
+        <div class="player-card reveal">
+          <div class="player-img-wrap">
+            <img src="https://media.wusa9.com/assets/WUSA/images/f3244b9c-f7f9-4609-920c-3855da447322/20250510T212354/f3244b9c-f7f9-4609-920c-3855da447322_750x422.jpg" alt="Dan Carter" class="player-img">
+            <span class="player-badge">Captain</span>
+          </div>
+          <div class="player-info">
+            <h4>Dan "The Tank" Carter</h4>
+            <p style="font-size:0.85rem; font-weight:600; color:var(--primary); text-transform:uppercase;">Number 8 / Back Row</p>
+            <p style="font-size:0.85rem; margin-top:5px;">Dan has been leading the Titans for 4 seasons. Renowned for physical ball carrying and breakdown dominance.</p>
+            <div class="player-traits">
+              <span class="trait-tag">Strength</span>
+              <span class="trait-tag">Tackling</span>
+              <span class="trait-tag">Leader</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Player 2 -->
+        <div class="player-card reveal reveal-delay-1">
+          <div class="player-img-wrap">
+            <img src="https://content.api.news/v3/images/bin/fa508e7b2d9ed101b382bc7c115e2b0a" alt="Thomas Lang" class="player-img">
+            <span class="player-badge">V Captain</span>
+          </div>
+          <div class="player-info">
+            <h4>Thomas Lang</h4>
+            <p style="font-size:0.85rem; font-weight:600; color:var(--primary); text-transform:uppercase;">Fly-Half / Backs</p>
+            <p style="font-size:0.85rem; margin-top:5px;">The playmaker. Possesses an exceptional tactical kicking game and quick distribution under defensive pressure.</p>
+            <div class="player-traits">
+              <span class="trait-tag">Kicking</span>
+              <span class="trait-tag">Agility</span>
+              <span class="trait-tag">Playmaker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Player 3 -->
+        <div class="player-card reveal reveal-delay-2">
+          <div class="player-img-wrap">
+            <img src="https://d2cx26qpfwuhvu.cloudfront.net/munster/wp-content/uploads/2026/05/20111510/Untitled-design-78-804x491.png" alt="Liam Nkosi" class="player-img">
+            <span class="player-badge">Senior</span>
+          </div>
+          <div class="player-info">
+            <h4>Liam Nkosi</h4>
+            <p style="font-size:0.85rem; font-weight:600; color:var(--primary); text-transform:uppercase;">Winger / Outside Back</p>
+            <p style="font-size:0.85rem; margin-top:5px;">A pure sprinter and academy graduate. Led the league in try-scoring last season with blistering outside pace.</p>
+            <div class="player-traits">
+              <span class="trait-tag">Pace</span>
+              <span class="trait-tag">Evasion</span>
+              <span class="trait-tag">Academy Grad</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       YOUTH DEVELOPMENT ACADEMY
+       ============================================= -->
+  <section class="section" id="youth-academy" style="background: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Youth Development</span>
+        <h2>Rugby Academy (U14 - U18)</h2>
+        <p>Our junior programs focus on safe player technique, physical conditioning, and spatial coordination under certified IRFU/RFU trainers.</p>
+      </div>
+
+      <div class="grid" style="grid-template-columns: 1fr; gap: var(--space-10); align-items: center;">
+        <div class="reveal">
+          <img src="https://academyrfc.co.uk/wp-content/uploads/2024/01/20231014-academy-v-letterkenny-009-john-mcmurtry-1.jpg" alt="Youth academy players practicing passing drills on rugby field" class="hero-img-main" style="width: 100%; max-width: 680px; margin: 0 auto; aspect-ratio: 16/9; border: 3px solid var(--primary);">
+        </div>
+
+        <div class="reveal" style="text-align: center; max-width: 800px; margin: 0 auto;">
+          <h3 style="margin-bottom: var(--space-4); color: var(--primary);">Academy Philosophy</h3>
+          <p style="margin-bottom: var(--space-4);">We believe that youth development is about planting seeds for both athletic prowess and lifelong integrity. Our academy program separates players into technical bands ensuring that contact safety rules are rigorously checked and aligned with age-based weight guidelines.</p>
+          <p style="margin-bottom: var(--space-6);">Each child gets custom coaching, nutritional advice, fitness profiling, and game time, in a highly supportive environment.</p>
+          
+          <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-4);">
+            <div class="card" style="padding: var(--space-4); text-align: center;">
+              <h4 style="color: var(--primary); margin-bottom: var(--space-2);">U18 Academy</h4>
+              <p style="font-size:0.85rem;">Full contact, tactical match simulation, preparing athletes for collegiate and professional entry.</p>
+            </div>
+            <div class="card" style="padding: var(--space-4); text-align: center;">
+              <h4 style="color: var(--primary); margin-bottom: var(--space-2);">U14 Academy</h4>
+              <p style="font-size:0.85rem;">Structured contact introduction, skill-focused development, spatial awareness, and rules.</p>
+            </div>
+            <div class="card" style="padding: var(--space-4); text-align: center;">
+              <h4 style="color: var(--primary); margin-bottom: var(--space-2);">Mini Titans (U10)</h4>
+              <p style="font-size:0.85rem;">Non-contact tag rugby, hand-eye coordination games, physical activity, and sport fun.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       COACHING STAFF
+       ============================================= -->
+  <section class="section reveal" id="coaching-staff">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Coaches</span>
+        <h2>Experienced Leadership</h2>
+        <p>Our program is directed by former professional players and world-class developmental coaches.</p>
+      </div>
+
+      <div class="player-grid">
+        <!-- Coach 1 -->
+        <div class="player-card reveal">
+          <div class="player-img-wrap">
+            <img src="https://s.france24.com/media/display/acc0204c-5216-11ee-8b4a-005056a90321/w:1280/p:4x3/000_33UD8F8.jpg" alt="Coach Alistair Vance" class="player-img">
+          </div>
+          <div class="player-info">
+            <h4>Coach Alistair Vance</h4>
+            <p style="font-size:0.85rem; font-weight:600; color:var(--secondary); text-transform:uppercase;">Director of Rugby / Head Coach</p>
+            <p style="font-size:0.85rem; margin-top:5px;">Former international player with 15 years of coaching experience. Vance oversees both Senior strategies and youth development curriculum.</p>
+            <div class="player-traits">
+              <span class="trait-tag">Level 4 Certified</span>
+              <span class="trait-tag">Tactics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coach 2 -->
+        <div class="player-card reveal reveal-delay-1">
+          <div class="player-img-wrap">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQp2nqmAAVQZU9QZAHMLCwkEFKwgyhRfRKAvUsiaQi-4ZBEQkQvIhVjQA&s=10" alt="Coach Sarah Jenkins" class="player-img">
+          </div>
+          <div class="player-info">
+            <h4>Coach Sarah Jenkins</h4>
+            <p style="font-size:0.85rem; font-weight:600; color:var(--secondary); text-transform:uppercase;">Head of Youth Development</p>
+            <p style="font-size:0.85rem; margin-top:5px;">Sarah specializes in junior athletic training. She is focused on athletic movement patterns, safety metrics, and mental toughness training.</p>
+            <div class="player-traits">
+              <span class="trait-tag">Sports Science</span>
+              <span class="trait-tag">Safety Specialist</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coach 3 -->
+        <div class="player-card reveal reveal-delay-2">
+          <div class="player-img-wrap">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZLGZ2YBiq7v_MvhMDSueyD00adPBL3AJNuvHwPnGdqgTvvf8z9uyI8w1a&s=10" alt="Coach Diana Diaz" class="player-img">
+          </div>
+          <div class="player-info">
+            <h4>Coach Robert Diaz</h4>
+            <p style="font-size:0.85rem; font-weight:600; color:var(--secondary); text-transform:uppercase;">Strength & Conditioning Coach</p>
+            <p style="font-size:0.85rem; margin-top:5px;">Diaz manages custom gym and pitch conditioning plans for both senior teams and growing junior athletes.</p>
+            <div class="player-traits">
+              <span class="trait-tag">Fitness</span>
+              <span class="trait-tag">Rehabilitation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       TRAINING SCHEDULES
+       ============================================= -->
+  <section class="section-sm reveal" id="training-schedules" style="background: var(--bg-secondary); border-top: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: var(--space-8);">
+        <span class="eyebrow">Routine</span>
+        <h2>Weekly Training Schedules</h2>
+      </div>
+
+      <div class="fixtures-table-wrap">
+        <table class="fixtures-table">
+          <thead>
+            <tr>
+              <th>Squad</th>
+              <th>Days</th>
+              <th>Time</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Senior Men's First XV</strong></td>
+              <td>Tuesdays & Thursdays</td>
+              <td>19:00 - 21:00</td>
+              <td>Titans Field - Pitch A</td>
+            </tr>
+            <tr>
+              <td><strong>U18 Academy</strong></td>
+              <td>Mondays & Wednesdays</td>
+              <td>18:30 - 20:00</td>
+              <td>Titans Field - Pitch B</td>
+            </tr>
+            <tr>
+              <td><strong>U14 Academy</strong></td>
+              <td>Mondays & Wednesdays</td>
+              <td>17:00 - 18:30</td>
+              <td>Titans Field - Pitch B</td>
+            </tr>
+            <tr>
+              <td><strong>Mini Titans (U10 / U12)</strong></td>
+              <td>Saturday Mornings</td>
+              <td>09:00 - 10:30</td>
+              <td>Titans Field - Training Grid</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SITE FOOTER
+       ============================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand" style="margin-bottom: var(--space-4);">
+            <div class="brand-logo" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <span class="brand-name">Titans RFC</span>
+          </a>
+          <p class="footer-desc">Fostering high-performance rugby and character development through dedicated coaching, community values, and athletic excellence.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>The Club</h5>
+          <ul class="footer-links">
+            <li><a href="./teams.html" class="footer-link">Senior Teams</a></li>
+            <li><a href="./teams.html#youth-academy" class="footer-link">Youth Academy</a></li>
+            <li><a href="./fixtures.html" class="footer-link">Schedule & Results</a></li>
+            <li><a href="./sponsors.html" class="footer-link">Our Sponsors</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Get Involved</h5>
+          <ul class="footer-links">
+            <li><a href="./membership.html" class="footer-link">Player Registration</a></li>
+            <li><a href="./membership.html#supporter-tiers" class="footer-link">Supporter Packages</a></li>
+            <li><a href="./sponsors.html#partnership-info" class="footer-link">Corporate Sponsor</a></li>
+            <li><a href="./contact.html" class="footer-link">FAQs & Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Titans Newsletter</h5>
+          <p class="footer-desc" style="margin-bottom: var(--space-4);">Get match notifications, club news, and gear discounts.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <div class="form-group" style="margin-bottom: var(--space-3); position: relative;">
+              <input type="email" class="form-control" placeholder="Enter your email" required aria-label="Email for Newsletter">
+            </div>
+            <button type="submit" class="btn btn-primary btn-sm" style="width: 100%;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2026 Titans RFC. All rights reserved. Registered Amateur Sports Association.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Play</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top" id="back-to-top-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

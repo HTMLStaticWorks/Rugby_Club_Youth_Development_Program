@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Titans RFC</title>
+  <meta name="description" content="Log in to the Titans RFC membership and youth academy portal to access rosters, schedules, and club news.">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+
+  <!-- =============================================
+       AUTH TOPBAR
+       ============================================= -->
+  <div class="auth-topbar">
+    <button class="rtl-toggle" id="rtl-toggle-auth" aria-label="Toggle layout direction">RTL</button>
+    <button class="theme-toggle" id="theme-toggle-auth" aria-label="Toggle dark mode">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- =============================================
+       AUTH SECTION
+       ============================================= -->
+  <main class="auth-wrapper" id="login-form-wrapper" style="padding-top: calc(var(--header-height) + var(--space-8));">
+    <div class="hero-bg">
+      <div class="hero-blob hero-blob-1" style="width: 400px; height: 400px; top: -100px; right: -100px;"></div>
+      <div class="hero-blob hero-blob-2" style="width: 300px; height: 300px; bottom: -50px; left: -50px;"></div>
+    </div>
+    <div class="auth-card reveal">
+      <div class="auth-header">
+        <!-- Brand logo and name same as header -->
+        <a href="../index.html" class="brand" style="justify-content: center; margin-bottom: var(--space-6);">
+          <div class="brand-logo" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <span class="brand-name">Titans RFC</span>
+        </a>
+        <h2>Welcome Back</h2>
+        <p>Access your booking history and club details</p>
+      </div>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label class="form-label" for="login-email">EMAIL ADDRESS</label>
+          <input type="email" class="form-control" id="login-email" required placeholder="">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">PASSWORD</label>
+          <div class="input-icon-wrap">
+            <input type="password" class="form-control" id="login-password" required placeholder="">
+            <button type="button" class="input-icon-btn toggle-password" data-target="login-password" aria-label="Show password">
+              <!-- Dynamically populated by main.js -->
+            </button>
+          </div>
+        </div>
+
+        <div class="auth-checkbox-group">
+          <label class="auth-checkbox-label" for="remember-me">
+            <input type="checkbox" id="remember-me" style="width: 16px; height: 16px; cursor: pointer;">
+            <span>Remember Me</span>
+          </label>
+          <a href="#" class="auth-forgot-link">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Sign In</button>
+
+        <div class="auth-separator">OR CONTINUE WITH</div>
+
+        <!-- Social login options -->
+        <button type="button" class="btn-social">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22c-.23-.66-.35-1.36-.35-2.09z" fill="#FBBC05"/>
+            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.53 12-4.53z" fill="#EA4335"/>
+          </svg>
+          <span>Google</span>
+        </button>
+
+        <button type="button" class="btn-social">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.54 9.1 1.51 12.06 1.002 1.45 2.188 3.07 3.795 3.01 1.558-.06 2.15-1.002 4.028-1.002 1.877 0 2.417.998 4.059.97 1.67-.03 2.712-1.46 3.729-2.947 1.176-1.71 1.66-3.37 1.687-3.46-.036-.017-3.235-1.237-3.268-4.91-.03-3.085 2.545-4.565 2.664-4.636-1.442-2.112-3.69-2.35-4.475-2.404-1.899-.153-3.633 1.155-4.588 1.155zM15.987 3.868c.817-.98 1.368-2.35 1.22-3.719-1.178.048-2.604.78-3.454 1.766-.746.856-1.399 2.25-1.228 3.593 1.308.102 2.645-.66 3.462-1.64z"/>
+          </svg>
+          <span>Apple</span>
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        <p>Don't have an account? <a href="./register.html" id="register-redirect">Register here</a></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
