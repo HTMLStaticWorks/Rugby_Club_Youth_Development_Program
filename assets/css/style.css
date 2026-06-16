@@ -1483,8 +1483,31 @@ strong, b { font-weight: 500; }
   overflow: hidden;
 }
 
+@media (min-width: 1024px) {
+  .page-hero {
+    padding: 12rem 0 10rem;
+    min-height: 55vh;
+  }
+}
+
 @media (min-width: 1440px) {
-  .page-hero { padding: 10rem 0 8rem; min-height: 45vh; }
+  .page-hero {
+    padding: 12rem 0 10rem;
+    min-height: 55vh;
+  }
+}
+
+@media (max-width: 360px) {
+  .page-hero {
+    padding: 4.5rem 0 3.5rem;
+    min-height: 25vh;
+  }
+  .page-hero h1 {
+    font-size: 1.75rem !important;
+  }
+  .page-hero p {
+    font-size: 0.8rem !important;
+  }
 }
 
 .page-hero h1, .page-hero p { color: #fff !important; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
