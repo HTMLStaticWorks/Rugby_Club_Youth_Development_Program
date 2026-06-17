@@ -830,7 +830,7 @@ strong, b { font-weight: 500; }
   gap: var(--space-6);
 }
 
-@media (min-width: 1440px) {c
+@media (min-width: 1440px) {
   .charter-grid {
     grid-template-columns: repeat(3, 1fr) !important;
   }
