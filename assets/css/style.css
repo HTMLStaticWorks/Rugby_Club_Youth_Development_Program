@@ -197,6 +197,7 @@ strong, b { font-weight: 500; }
 }
 
 .section-header h2 { margin-bottom: var(--space-4); }
+#about-overview .section-header h2 { margin-bottom: var(--space-6); }
 .section-header p { max-width: 580px; margin: 0 auto; font-size: 1.05rem; }
 
 .grid { display: grid; }
@@ -359,10 +360,17 @@ strong, b { font-weight: 500; }
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  overflow: hidden;
   box-shadow: 0 4px 12px var(--primary-glow);
   transition: transform var(--transition-spring);
   border: 2px solid var(--secondary);
+}
+
+.brand-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .brand:hover .brand-logo { transform: scale(1.05); }
@@ -1319,6 +1327,23 @@ strong, b { font-weight: 500; }
   display: block;
 }
 
+.sponsor-card-logo-wrap {
+  width: 100%;
+  height: 160px;
+  background: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-6);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sponsor-card-logo-wrap svg {
+  width: 80%;
+  height: auto;
+  max-height: 90px;
+}
+
 .sponsor-card-content {
   padding: var(--space-8);
   flex-grow: 1;
@@ -1532,7 +1557,7 @@ strong, b { font-weight: 500; }
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.45);
+  background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.5) 100%);
 }
 
 .page-hero > * { position: relative; z-index: 1; }
@@ -2326,6 +2351,12 @@ select.form-control {
 .charter-grid .card .card-body p,
 .features-grid .card .card-body p {
   flex-grow: 1 !important;
+  margin-bottom: var(--space-5) !important;
+}
+
+.features-grid .card .card-body h3,
+.charter-grid .card .card-body h4 {
+  margin-bottom: var(--space-3) !important;
 }
 
 /* — Player cards (Home news, Teams players/coaches) — */
