@@ -2298,8 +2298,8 @@ select.form-control {
   }
 }
 
-/* THE TITANS CHARTER — 3 columns at 1440px (shows all 6 cards in 3×2 grid) */
-@media (min-width: 1440px) and (max-width: 1535px) {
+/* THE TITANS CHARTER — 3 columns at 1440px and above (shows all 6 cards in 3×2 grid) */
+@media (min-width: 1440px) {
   #club-values .grid {
     grid-template-columns: repeat(3, 1fr) !important;
   }
